@@ -1,9 +1,9 @@
-import headerBanner from "../assets/Images/header-banner.png";
+import headerBanner from "../../assets/Images/header-banner.png";
 import "./header.css";
 
 export default function Header() {
   return (
-    <header>
+    <main>
       <img id="header-img" src={headerBanner} alt="header-banner" />
       <div id="buttons">
         <button>Home</button>
@@ -12,6 +12,6 @@ export default function Header() {
         <button>About</button>
         <button>Contact</button>
       </div>
-    </header>
+    </main>
   );
 }
