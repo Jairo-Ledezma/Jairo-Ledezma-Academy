@@ -1,19 +1,14 @@
 import bodyimg from "../../assets/Images/body.png";
-import Opinion from "../Opinion/Opinion";
+import OpinionContainer from "../Opinion-Container/OpinionContainer";
+import OpinionHeader from "../OpinionHeader/OpinionHeader";
 import "./body.css";
 
 export default function Body() {
   return (
     <>
-      <main id="body-section" style={{ backgroundImage: `url(${bodyimg})` }}>
-        <div id="opinion-container">
-          <Opinion />
-          <Opinion />
-          <Opinion />
-          <Opinion />
-          <Opinion />
-          <Opinion />
-        </div>
+      <main id="body-section">
+        <OpinionHeader />
+        <OpinionContainer />
       </main>
     </>
   );

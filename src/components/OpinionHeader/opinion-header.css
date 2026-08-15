@@ -1,0 +1,24 @@
+#opinion-header {
+  text-align: center;
+
+  margin: 20px auto 30px;
+  padding: 18px 25px;
+
+  width: fit-content;
+
+  background: linear-gradient(135deg, rgb(109, 167, 233), rgb(63, 126, 199));
+
+  border: 5px solid #12467a;
+  border-radius: 30px 10px 30px 10px;
+
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+#opinion-header h1 {
+  margin: 0;
+
+  color: white;
+  font-size: 28px;
+
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+}

@@ -1,7 +1,44 @@
 .opinions {
-  color: white;
+  position: relative;
+
   font-weight: bold;
   margin: 10px;
+  box-sizing: border-box;
+
+  border: 5px solid #12467a;
+  background: linear-gradient(135deg, rgb(109, 167, 233), rgb(63, 126, 199));
+
+  border-radius: 25px;
+
+  height: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.opinions::before {
+  content: "";
+  position: absolute;
+  bottom: -22px;
+  left: 32px;
+
+  border-top: 18px solid #12467a;
+  border-right: 18px solid transparent;
+}
+
+.opinions::after {
+  content: "";
+  position: absolute;
+
+  bottom: -15px;
+  left: 35px;
+
+  width: 0;
+  height: 0;
+
+  border-top: 15px solid rgb(109, 167, 233);
+  border-right: 15px solid transparent;
 }
 
 .opinions p {
@@ -9,6 +46,4 @@
   margin: 0;
   color: white;
   text-align: center;
-  border: 2px solid #12467a;
-  box-sizing: border-box;
 }

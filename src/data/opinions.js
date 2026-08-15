@@ -8,3 +8,5 @@ const opinions = [
   "The practice exercises make learning English feel much less stressful.",
   "I would recommend this academy to anyone who wants to improve their English step by step.",
 ];
+
+export default opinions;

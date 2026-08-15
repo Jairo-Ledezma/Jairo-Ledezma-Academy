@@ -1,0 +1,25 @@
+#footer-section {
+  text-align: center;
+
+  padding: 10px 10px;
+
+  width: fit-content;
+
+  background: linear-gradient(135deg, rgb(109, 167, 233), rgb(63, 126, 199));
+
+  border: 5px solid #12467a;
+  border-radius: 30px 10px 30px 10px;
+
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+
+  margin: 25px auto 0px;
+}
+
+#footer-section p {
+  margin: 0;
+
+  color: white;
+  font-size: 15px;
+
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+}
