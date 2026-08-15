@@ -6,7 +6,7 @@
   box-sizing: border-box;
 
   border: 5px solid #12467a;
-  background: linear-gradient(135deg, rgb(109, 167, 233), rgb(63, 126, 199));
+  background: linear-gradient(135deg, rgb(64, 144, 236), rgb(8, 98, 202));
 
   border-radius: 25px;
 
@@ -37,7 +37,7 @@
   width: 0;
   height: 0;
 
-  border-top: 15px solid rgb(109, 167, 233);
+  border-top: 15px solid rgb(64, 144, 236);
   border-right: 15px solid transparent;
 }
 
